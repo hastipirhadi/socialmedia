@@ -50,6 +50,9 @@ li{
   flex-direction: row;
   gap: 10px;
 }
+li:hover{
+  cursor: pointer;
+}
 .show-box{
 opacity: 0.3;
 }
